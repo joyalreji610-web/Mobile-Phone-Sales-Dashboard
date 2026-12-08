@@ -96,5 +96,4 @@ Mobile-Sales-Power-BI-Dashboard/
 
 **Joyal Reji**, Data Analyst (Fresher), Kerala, India
 
-- LinkedIn: _add your LinkedIn profile link_
-- GitHub: _add your GitHub profile link_
+
